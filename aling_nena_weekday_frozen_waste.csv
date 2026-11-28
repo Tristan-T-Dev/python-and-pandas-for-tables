@@ -1,0 +1,96 @@
+Date,Product,Category,DayType,DayName,UnitsWasted,UnitCost,WasteCost,WasteCost_calc,WasteReason,WeekStart_calc,HasWaste
+2026-11-17,Tocino 250 g,Frozen & Chilled,Weekday,Tue,16,78.31,1252.96,1252.96,Thawing / storage incident,2026-11-16,True
+2026-09-01,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,11,77.58,853.38,853.38,Thawing / storage incident,2026-08-31,True
+2026-11-17,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,11,77.58,853.38,853.38,Thawing / storage incident,2026-11-16,True
+2026-09-23,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,8,102.01,816.08,816.08,Expiry / quality withdrawal,2026-09-21,True
+2026-09-29,Tocino 250 g,Frozen & Chilled,Weekday,Tue,9,78.31,704.79,704.79,Expiry / quality withdrawal,2026-09-28,True
+2026-09-29,Hotdogs 500 g,Frozen & Chilled,Weekday,Tue,6,102.01,612.06,612.0600000000001,Expiry / quality withdrawal,2026-09-28,True
+2026-10-12,Hotdogs 500 g,Frozen & Chilled,Weekday,Mon,6,102.01,612.06,612.0600000000001,Thawing / storage incident,2026-10-12,True
+2026-11-02,Siomai pack,Frozen & Chilled,Weekday,Mon,8,71.45,571.6,571.6,Thawing / storage incident,2026-11-02,True
+2026-10-13,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,7,77.58,543.06,543.06,Expiry / quality withdrawal,2026-10-12,True
+2026-09-17,Hotdogs 500 g,Frozen & Chilled,Weekday,Thu,5,102.01,510.05,510.05,Expiry / quality withdrawal,2026-09-14,True
+2026-09-30,Tocino 250 g,Frozen & Chilled,Weekday,Wed,6,78.31,469.86,469.86,Expiry / quality withdrawal,2026-09-28,True
+2026-11-10,Tocino 250 g,Frozen & Chilled,Weekday,Tue,6,78.31,469.86,469.86,Expiry / quality withdrawal,2026-11-09,True
+2026-10-06,Siomai pack,Frozen & Chilled,Weekday,Tue,6,71.45,428.7,428.70000000000005,Thawing / storage incident,2026-10-05,True
+2026-09-09,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,4,102.01,408.04,408.04,Expiry / quality withdrawal,2026-09-07,True
+2026-09-16,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,4,102.01,408.04,408.04,Expiry / quality withdrawal,2026-09-14,True
+2026-09-24,Hotdogs 500 g,Frozen & Chilled,Weekday,Thu,4,102.01,408.04,408.04,Expiry / quality withdrawal,2026-09-21,True
+2026-09-01,Tocino 250 g,Frozen & Chilled,Weekday,Tue,5,78.31,391.55,391.55,Expiry / quality withdrawal,2026-08-31,True
+2026-10-27,Tocino 250 g,Frozen & Chilled,Weekday,Tue,5,78.31,391.55,391.55,Expiry / quality withdrawal,2026-10-26,True
+2026-09-22,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,5,77.58,387.9,387.9,Expiry / quality withdrawal,2026-09-21,True
+2026-10-13,Siomai pack,Frozen & Chilled,Weekday,Tue,5,71.45,357.25,357.25,Expiry / quality withdrawal,2026-10-12,True
+2026-11-11,Siomai pack,Frozen & Chilled,Weekday,Wed,5,71.45,357.25,357.25,Expiry / quality withdrawal,2026-11-09,True
+2026-09-08,Tocino 250 g,Frozen & Chilled,Weekday,Tue,4,78.31,313.24,313.24,Expiry / quality withdrawal,2026-09-07,True
+2026-09-16,Tocino 250 g,Frozen & Chilled,Weekday,Wed,4,78.31,313.24,313.24,Expiry / quality withdrawal,2026-09-14,True
+2026-09-16,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-09-14,True
+2026-09-17,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-09-14,True
+2026-10-27,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-10-26,True
+2026-11-03,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-11-02,True
+2026-11-04,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-11-02,True
+2026-11-10,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-11-09,True
+2026-11-11,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,4,77.58,310.32,310.32,Expiry / quality withdrawal,2026-11-09,True
+2026-11-03,Hotdogs 500 g,Frozen & Chilled,Weekday,Tue,3,102.01,306.03,306.03000000000003,Expiry / quality withdrawal,2026-11-02,True
+2026-09-01,Siomai pack,Frozen & Chilled,Weekday,Tue,4,71.45,285.8,285.8,Expiry / quality withdrawal,2026-08-31,True
+2026-10-19,Siomai pack,Frozen & Chilled,Weekday,Mon,4,71.45,285.8,285.8,Thawing / storage incident,2026-10-19,True
+2026-09-17,Tocino 250 g,Frozen & Chilled,Weekday,Thu,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-09-14,True
+2026-09-23,Tocino 250 g,Frozen & Chilled,Weekday,Wed,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-09-21,True
+2026-09-24,Tocino 250 g,Frozen & Chilled,Weekday,Thu,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-09-21,True
+2026-10-07,Tocino 250 g,Frozen & Chilled,Weekday,Wed,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-10-05,True
+2026-10-13,Tocino 250 g,Frozen & Chilled,Weekday,Tue,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-10-12,True
+2026-10-20,Tocino 250 g,Frozen & Chilled,Weekday,Tue,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-10-19,True
+2026-10-21,Tocino 250 g,Frozen & Chilled,Weekday,Wed,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-10-19,True
+2026-11-03,Tocino 250 g,Frozen & Chilled,Weekday,Tue,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-11-02,True
+2026-11-12,Tocino 250 g,Frozen & Chilled,Weekday,Thu,3,78.31,234.93,234.93,Expiry / quality withdrawal,2026-11-09,True
+2026-09-15,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,3,77.58,232.74,232.74,Expiry / quality withdrawal,2026-09-14,True
+2026-10-08,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,3,77.58,232.74,232.74,Expiry / quality withdrawal,2026-10-05,True
+2026-10-15,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,3,77.58,232.74,232.74,Expiry / quality withdrawal,2026-10-12,True
+2026-10-21,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,3,77.58,232.74,232.74,Expiry / quality withdrawal,2026-10-19,True
+2026-10-28,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,3,77.58,232.74,232.74,Expiry / quality withdrawal,2026-10-26,True
+2026-09-23,Siomai pack,Frozen & Chilled,Weekday,Wed,3,71.45,214.35,214.35000000000002,Expiry / quality withdrawal,2026-09-21,True
+2026-10-27,Siomai pack,Frozen & Chilled,Weekday,Tue,3,71.45,214.35,214.35000000000002,Expiry / quality withdrawal,2026-10-26,True
+2026-09-02,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,2,102.01,204.02,204.02,Expiry / quality withdrawal,2026-08-31,True
+2026-10-14,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,2,102.01,204.02,204.02,Expiry / quality withdrawal,2026-10-12,True
+2026-10-15,Hotdogs 500 g,Frozen & Chilled,Weekday,Thu,2,102.01,204.02,204.02,Expiry / quality withdrawal,2026-10-12,True
+2026-10-21,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,2,102.01,204.02,204.02,Expiry / quality withdrawal,2026-10-19,True
+2026-10-28,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,2,102.01,204.02,204.02,Expiry / quality withdrawal,2026-10-26,True
+2026-11-18,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,2,102.01,204.02,204.02,Expiry / quality withdrawal,2026-11-16,True
+2026-09-03,Tocino 250 g,Frozen & Chilled,Weekday,Thu,2,78.31,156.62,156.62,Expiry / quality withdrawal,2026-08-31,True
+2026-10-01,Tocino 250 g,Frozen & Chilled,Weekday,Thu,2,78.31,156.62,156.62,Expiry / quality withdrawal,2026-09-28,True
+2026-10-22,Tocino 250 g,Frozen & Chilled,Weekday,Thu,2,78.31,156.62,156.62,Expiry / quality withdrawal,2026-10-19,True
+2026-10-28,Tocino 250 g,Frozen & Chilled,Weekday,Wed,2,78.31,156.62,156.62,Expiry / quality withdrawal,2026-10-26,True
+2026-11-04,Tocino 250 g,Frozen & Chilled,Weekday,Wed,2,78.31,156.62,156.62,Expiry / quality withdrawal,2026-11-02,True
+2026-10-14,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,2,77.58,155.16,155.16,Expiry / quality withdrawal,2026-10-12,True
+2026-10-20,Longganisa 250 g,Frozen & Chilled,Weekday,Tue,2,77.58,155.16,155.16,Expiry / quality withdrawal,2026-10-19,True
+2026-10-29,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,2,77.58,155.16,155.16,Expiry / quality withdrawal,2026-10-26,True
+2026-11-05,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,2,77.58,155.16,155.16,Expiry / quality withdrawal,2026-11-02,True
+2026-11-18,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,2,77.58,155.16,155.16,Expiry / quality withdrawal,2026-11-16,True
+2026-09-02,Siomai pack,Frozen & Chilled,Weekday,Wed,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-08-31,True
+2026-09-03,Siomai pack,Frozen & Chilled,Weekday,Thu,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-08-31,True
+2026-09-17,Siomai pack,Frozen & Chilled,Weekday,Thu,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-09-14,True
+2026-09-24,Siomai pack,Frozen & Chilled,Weekday,Thu,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-09-21,True
+2026-09-25,Siomai pack,Frozen & Chilled,Weekday,Fri,2,71.45,142.9,142.9,Thawing / storage incident,2026-09-21,True
+2026-09-30,Siomai pack,Frozen & Chilled,Weekday,Wed,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-09-28,True
+2026-10-29,Siomai pack,Frozen & Chilled,Weekday,Thu,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-10-26,True
+2026-11-03,Siomai pack,Frozen & Chilled,Weekday,Tue,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-11-02,True
+2026-11-18,Siomai pack,Frozen & Chilled,Weekday,Wed,2,71.45,142.9,142.9,Expiry / quality withdrawal,2026-11-16,True
+2026-09-21,Hotdogs 500 g,Frozen & Chilled,Weekday,Mon,1,102.01,102.01,102.01,Damaged packaging,2026-09-21,True
+2026-10-08,Hotdogs 500 g,Frozen & Chilled,Weekday,Thu,1,102.01,102.01,102.01,Expiry / quality withdrawal,2026-10-05,True
+2026-10-29,Hotdogs 500 g,Frozen & Chilled,Weekday,Thu,1,102.01,102.01,102.01,Expiry / quality withdrawal,2026-10-26,True
+2026-11-10,Hotdogs 500 g,Frozen & Chilled,Weekday,Tue,1,102.01,102.01,102.01,Damaged packaging,2026-11-09,True
+2026-11-11,Hotdogs 500 g,Frozen & Chilled,Weekday,Wed,1,102.01,102.01,102.01,Expiry / quality withdrawal,2026-11-09,True
+2026-08-31,Tocino 250 g,Frozen & Chilled,Weekday,Mon,1,78.31,78.31,78.31,Damaged packaging,2026-08-31,True
+2026-10-05,Tocino 250 g,Frozen & Chilled,Weekday,Mon,1,78.31,78.31,78.31,Damaged packaging,2026-10-05,True
+2026-10-15,Tocino 250 g,Frozen & Chilled,Weekday,Thu,1,78.31,78.31,78.31,Expiry / quality withdrawal,2026-10-12,True
+2026-10-26,Tocino 250 g,Frozen & Chilled,Weekday,Mon,1,78.31,78.31,78.31,Damaged packaging,2026-10-26,True
+2026-11-06,Tocino 250 g,Frozen & Chilled,Weekday,Fri,1,78.31,78.31,78.31,Damaged packaging,2026-11-02,True
+2026-11-18,Tocino 250 g,Frozen & Chilled,Weekday,Wed,1,78.31,78.31,78.31,Expiry / quality withdrawal,2026-11-16,True
+2026-09-03,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,1,77.58,77.58,77.58,Expiry / quality withdrawal,2026-08-31,True
+2026-09-23,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,1,77.58,77.58,77.58,Expiry / quality withdrawal,2026-09-21,True
+2026-09-30,Longganisa 250 g,Frozen & Chilled,Weekday,Wed,1,77.58,77.58,77.58,Expiry / quality withdrawal,2026-09-28,True
+2026-11-19,Longganisa 250 g,Frozen & Chilled,Weekday,Thu,1,77.58,77.58,77.58,Expiry / quality withdrawal,2026-11-16,True
+2026-09-08,Siomai pack,Frozen & Chilled,Weekday,Tue,1,71.45,71.45,71.45,Damaged packaging,2026-09-07,True
+2026-09-10,Siomai pack,Frozen & Chilled,Weekday,Thu,1,71.45,71.45,71.45,Expiry / quality withdrawal,2026-09-07,True
+2026-10-14,Siomai pack,Frozen & Chilled,Weekday,Wed,1,71.45,71.45,71.45,Expiry / quality withdrawal,2026-10-12,True
+2026-10-20,Siomai pack,Frozen & Chilled,Weekday,Tue,1,71.45,71.45,71.45,Expiry / quality withdrawal,2026-10-19,True
+2026-10-30,Siomai pack,Frozen & Chilled,Weekday,Fri,1,71.45,71.45,71.45,Damaged packaging,2026-10-26,True
+2026-11-04,Siomai pack,Frozen & Chilled,Weekday,Wed,1,71.45,71.45,71.45,Expiry / quality withdrawal,2026-11-02,True
